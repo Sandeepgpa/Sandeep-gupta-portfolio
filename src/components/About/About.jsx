@@ -1,6 +1,7 @@
 import React from 'react'
 import ReactTypingEffect from 'react-typing-effect';
-import myImage from '../../assets/my-img.jpg';
+// import myImage from '../../assets/my-img.jpg';
+import myImage from '../../assets/Profile_Image.jpeg'
 
 const about = () => {
   return (
