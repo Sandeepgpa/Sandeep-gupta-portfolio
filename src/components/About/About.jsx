@@ -15,7 +15,7 @@ const about = () => {
   return (
     <section
       id="about"
-      className="py-4 px-[7vw ] md:px[7vw] lg:px-[20vw] font-sans mt-16 md:mt-24 lg:mt-8 "
+      className="py-4 px-[7vw ] md:px[7vw] lg:px-[20vw] font-sans mt-8 md:mt-24 lg:mt-8 "
     >
       <div className="flex flex-col-reverse md:flex-row justify-between items-center">
         <div className="w-1/2 text-center md:text-left mt-8 md:mt-0">
